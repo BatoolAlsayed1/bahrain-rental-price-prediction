@@ -1,0 +1,1 @@
+Machine learning project for predicting residential rental prices in Bahrain using historical real estate data, regression models, and feature engineering. Copy
